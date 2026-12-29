@@ -1,30 +1,14 @@
 import "./App.css";
-import { Button, ColorRed } from "./comoponents/Button/Button";
-import { GlobalProvider } from "./context/global.context";
-
+import { BookReader } from "./comoponents";
+import { FocusInput } from "./comoponents/UseRef/FocusInput";
+import { ShoppinCart } from "./comoponents/UseMemo/ShoppinCart";
 function App() {
-  // const submit = () => {
-  //   console.log("submitte");
-  // };
-
-  const handleClick = () => {
-    console.log("clickkk");
-  };
-  const dimeHola = () => {
-    alert("hola");
-  };
-
   return (
-    <GlobalProvider>
-      <ColorRed>
-        <Button parentMethod={dimeHola}>MyBotonRojo</Button>
-      </ColorRed>
-      <Button parentMethod={handleClick}> my boton normal </Button>
-
-      {/* <AppForm>
-      <button type="submit" onClick={submit}></button>
-      </AppForm> */}
-    </GlobalProvider>
+    <>
+      {/* <BookReader />
+      <FocusInput /> */}
+      <ShoppinCart />
+    </>
   );
 }
 
