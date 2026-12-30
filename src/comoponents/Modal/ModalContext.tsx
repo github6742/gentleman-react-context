@@ -26,4 +26,4 @@ const useModalContext = () => {
   return context;
 };
 
-export { ModalContext, useModalContext };
+export { ModalContext, useModalContext, ModalProvider };

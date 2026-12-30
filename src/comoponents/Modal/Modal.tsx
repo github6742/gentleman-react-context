@@ -28,6 +28,7 @@ export const Modal = ({ children }: Props) => {
     const handleEsc = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setState(false);
+        //   throw new Error("se murio filano");
       }
     };
     if (state) {
