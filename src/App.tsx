@@ -16,8 +16,22 @@ function App() {
   //   fetchMorty();
   // }, []);
 
-  const { loading, error, data, fetch } = useApi<Character>(getCharacter(1));
-  return <>{JSON.stringify(data)}</>;
+  const { loading, error, data, fetch } = useApi<Character>(getCharacter(1), {
+    autoFetch: true,
+  });
+
+  if (loading) {
+    return <p>Cargando</p>;
+  }
+  if (error) {
+    return <p>Error: {error.message}</p>;
+  }
+  return (
+    <>
+      {JSON.stringify(data)}
+      <button onClick={fetch}>Fetch</button>
+    </>
+  );
 }
 
 export default App;

@@ -24,6 +24,7 @@ export const useApi = <T,>(apiCall: UseApiCall<T>, options?: UseApiOptions): Use
     const fetch = useCallback(()=> {
         const {call, controller} = apiCall;
         setLoading(true);
+        
         call.then((response) =>{
             setData(response.data);
             setError(null);
